@@ -1,4 +1,4 @@
-# PantryChef 🥕
+# PantryChef 
 
 **Cook with what you already have.** PantryChef is a full-stack, serverless AWS application that tracks your pantry, turns a photo of your fridge into a structured ingredient list (Amazon Rekognition), and generates recipes grounded in your *actual* pantry contents (Amazon Bedrock) — prioritizing ingredients closest to expiry, and emailing you before food goes to waste.
 
